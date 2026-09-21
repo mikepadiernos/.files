@@ -31,7 +31,7 @@
   "explorer.fileNesting.enabled": true,
   "explorer.fileNesting.expand": false,
   "explorer.fileNesting.patterns": {
-    "//": "Last update at 8/31/2026, 9:36:40 PM",
+    "//": "Last update at 9/20/2026, 12:11:55 AM",
     ".agent": ".agent, .claude, .cline, .codebuddy, .codex, .commandcode, .continue, .crush, .cursor, .factory, .gemini, .goose, .junie, .kilocode, .kiro, .kode, .mcpjam, .mux, .neovate, .opencode, .openhands, .pi, .pochi, .qoder, .qwen, .roo, .trae, .windsurf, .zencoder",
     ".clang-tidy": ".clang-format, .clangd, compile_commands.json",
     ".env": "*.env, .env.*, .envrc, env.d.ts",
@@ -197,7 +197,8 @@
   ],
   "files.associations": {
     ".zsh_homebrew": "shellscript",
-    "*.sh": "shellscript"
+    "*.sh": "shellscript",
+    "*.css": "postcss"
   },
   "files.autoSave": "afterDelay",
   "github.copilot.enable": {
@@ -328,7 +329,11 @@
     "https://github.com": true,
     "https://github.com/paulmcauley/klassy/issues": true,
     "https://github.com/paulmcauley/klassy": true,
-    "https://github.com/paulmcauley": true
+    "https://github.com/paulmcauley": true,
+    "https://git.drupalcode.org/project/extra_field": {
+      "approveRequest": true,
+      "approveResponse": false
+    }
   },
   "tabulous.touchBar": false,
   "vscode-ollama.baseUrl": "http://127.0.0.1:11434",
@@ -355,7 +360,6 @@
   },
   "workbench.browser.experimentalUserTools.enabled": true,
   "workbench.editor.showTabs": "none",
-  "ddevManager.defaultDatabaseManager": "phpMyAdmin",
   "ddevManager.exposed": {},
   "dev.containers.githubCLILoginWithToken": true,
   "github-authentication.preferDeviceCodeFlow": true,
@@ -372,6 +376,42 @@
   ],
   "workbench.colorTheme": "A Mole Name Ed",
   "chat.mcp.gallery.enabled": true,
+  "colima.colimaPath": "/home/mikepadiernos/.local/share/mise/shims/colima",
+  "ddevManager.ddevBinaryPath": "/home/linuxbrew/.linuxbrew/bin/ddev",
+  "ddevManager.enableDebug": true,
+  "ddevManager.dockerProvider": "Colima",
+  "ddevManager.defaultDatabaseManager": "HeidiSQL",
+  "undotree.enabledExtensions": [
+    ".txt",
+    ".md",
+    ".twig",
+    ".css",
+    ".yml",
+    ".js",
+    ".gitignore",
+    ".php",
+    ".json",
+    ".htaccess",
+    ".sh",
+    ".web",
+    ".sql",
+    ".theme",
+    ".toml",
+    ".patch"
+  ],
+  "[json]": {
+    "editor.defaultFormatter": "rvest.vs-code-prettier-eslint"
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[css]": {
+
+
+    "editor.suggest.insertMode": "replace",
+    "cSpell.fixSpellingWithRenameProvider": false
+  },
   "chat.viewSessions.orientation": "stacked",
-  "colima.colimaPath": "/home/mikepadiernos/.local/share/mise/shims/colima"
+  "undotree.persistenceMode": "auto",
+  "undotree.enableDiagnostics": true
 }

@@ -96,4 +96,5 @@ The shell repo expects app configs and symlink sources to exist in ~/.files.
 
 ## Deprecation Notice
 
-The `.zsh`, `.asdf`, `.kde`, and `.konsave` folders are deprecated configurations and are planned for removal in a future cleanup.
+The `.zsh`, `.clearasdf`, `.kde`, and `.konsave` folders are deprecated configurations and are planned for removal in a future cleanup.
+ 
